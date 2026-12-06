@@ -43,7 +43,11 @@
     },
     {
       "@type": "CreativeWork",
-      "identifier": "https://doi.org/10.5281/zenodo.22645689"
+      "identifier": "https://doi.org/10.5281/zenodo.24546453"
+    },
+    {
+      "@type": "CreativeWork",
+      "identifier": "https://doi.org/10.5281/zenodo.24852053"
     },
     {
       "@type": "CreativeWork",

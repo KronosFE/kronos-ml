@@ -59,6 +59,12 @@ p.as_tagged("CGYRO (nonlinear gyrokinetic)")            # [T] retired_by CGYRO
 techno-economics calculator with a **financial firewall** — it carries no Kronos
 cost/price/valuation data, ever.
 
+## Papers
+
+The papers these codes support are collected in the Kronos Fusion Energy December 2026 Edition,
+[10.5281/zenodo.24852053](https://doi.org/10.5281/zenodo.24852053). Each paper names the codes it uses and links back to this repository.
+Please cite the software through [`CITATION.cff`](CITATION.cff).
+
 ## Honesty
 
 Every pre-registered miss is kept (KFLOW AC-18, KWARD <30 ms warning, KORE 1%

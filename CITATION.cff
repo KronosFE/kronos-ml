@@ -32,8 +32,19 @@ references:
     title: "CGYRO A1e nonlinear-kinetic turbulence map (mu=400 representative)"
     doi: "10.5281/zenodo.22136279"
   - type: generic
-    title: "Kronos De-Risking Register / publication series"
-    doi: "10.5281/zenodo.22645689"
+    title: "Kronos Fusion Energy, December 2026 Edition"
+    authors:
+      - family-names: Ford
+        given-names: "P. I."
+        orcid: "https://orcid.org/0000-0003-0395-1752"
+    doi: "10.5281/zenodo.24852053"
+  - type: article
+    title: "The Physics De-Risking Register: Gate-by-Gate Evidence, Independently Re-Run and Stamped, Across a Compact Spherical-Tokamak Breeder and Its D–3He Tandem-Mirror Burners"
+    authors:
+      - family-names: Ford
+        given-names: "P. I."
+        orcid: "https://orcid.org/0000-0003-0395-1752"
+    doi: "10.5281/zenodo.24546453"
   - type: dataset
     title: "Kronos AI + Quantum deposit"
     doi: "10.5281/zenodo.21842371"
