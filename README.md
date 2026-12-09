@@ -62,7 +62,7 @@ cost/price/valuation data, ever.
 ## Papers
 
 The papers these codes support are collected in the Kronos Fusion Energy December 2026 Edition,
-[10.5281/zenodo.24852053](https://doi.org/10.5281/zenodo.24852053). Each paper names the codes it uses and links back to this repository.
+[10.5281/zenodo.24852053](https://doi.org/10.5281/zenodo.24852053). Each paper names the codes it uses and links back to this repository. Each paper in the December 2026 Edition also has its own repository under KronosFE (`KFE-001`, `KFE-002`, …), holding its PDF, data and code package — browse them from the [Publications index](https://kronosfe.github.io/Publications/).
 Please cite the software through [`CITATION.cff`](CITATION.cff).
 
 ## Honesty
