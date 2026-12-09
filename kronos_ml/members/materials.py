@@ -14,7 +14,7 @@ from .. import register
 from ..base import Surrogate, Prediction
 
 # prefer the LIVE tree (never the red-apple backup, which is read-only)
-_RESULTS = ("/Users/pford/Desktop/Kronos Fusion Energy/01 - RESEARCH & DATA/"
+_RESULTS = ("/path/to/Kronos Fusion Energy/01 - RESEARCH & DATA/"
             "01 - Research, Data & Codes/_LOCAL_DERISK_CAMPAIGN_2026-08-25/runs/"
             "KX-L1-A4__ml-alloy-screen-refresh/chgnet_screen_results.json")
 
@@ -33,7 +33,7 @@ class KMAT(Surrogate):
         # read-only; the screen output lives in the red-apple mirror (do not write)
         g = glob.glob(_RESULTS)
         if not g:
-            g = glob.glob("/Users/pford/Desktop/Kronos Fusion Energy/**/"
+            g = glob.glob("/path/to/Kronos Fusion Energy/**/"
                           "chgnet_screen_results.json", recursive=True)
         d = json.load(open(g[0]))
         rk = d.get("ranking", d)

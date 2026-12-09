@@ -14,7 +14,7 @@ class KMAT(Surrogate):
         # read-only; the screen output lives in the red-apple mirror (do not write)
         g = glob.glob(_RESULTS)
         if not g:
-            g = glob.glob("/Users/pford/Desktop/Kronos Fusion Energy/**/"
+            g = glob.glob("/path/to/Kronos Fusion Energy/**/"
                           "chgnet_screen_results.json", recursive=True)
         d = json.load(open(g[0]))
         rk = d.get("ranking", d)

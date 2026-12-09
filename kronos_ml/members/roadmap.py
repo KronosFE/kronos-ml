@@ -18,7 +18,7 @@ from ..base import Surrogate, Prediction
 # real on-disk engineering data (reduced fidelity; full sims are the upgrade path)
 _RESEARCH = Path(os.environ.get(
     "KODEX_RESEARCH_ROOT",
-    "/Users/pford/Desktop/Kronos Fusion Energy/01 - RESEARCH & DATA/01 - Research, Data & Codes"))
+    "/path/to/Kronos Fusion Energy/01 - RESEARCH & DATA/01 - Research, Data & Codes"))
 _CD_SCAN = _RESEARCH / "KRONOS_PAPERS_2026-07-31" / "breeder" / "d1_cd_search.csv"
 _DIV_THERMAL = _RESEARCH / "BREEDER - Phase 2" / "H9 - exhaust divertor engineering" / "h9_target_thermal.csv"
 _SEEDING = _RESEARCH / "BREEDER - Phase 2" / "H9 - exhaust divertor engineering" / "h9_seeding.csv"

@@ -10,9 +10,9 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
-_DEFAULT_AIQ = ("/Users/pford/Desktop/Kronos Fusion Energy/01 - RESEARCH & DATA/"
+_DEFAULT_AIQ = ("/path/to/Kronos Fusion Energy/01 - RESEARCH & DATA/"
                 "01 - Research, Data & Codes/2026 Post Publication Research/AI_QUANTUM")
-_DEFAULT_PHASE3 = ("/Users/pford/Desktop/Kronos Fusion Energy/01 - RESEARCH & DATA/"
+_DEFAULT_PHASE3 = ("/path/to/Kronos Fusion Energy/01 - RESEARCH & DATA/"
                    "01 - Research, Data & Codes/PHASE 3 - Detailed Design Papers/"
                    "_HPC_CAMPAIGN_RESULTS_2026-08-25")
 
@@ -89,13 +89,13 @@ def read_csv(track_name: str, filename: str):
 
 
 # KISO medical-isotope cross-sections (route-B data, FENDL-3.2), {reaction, energy_MeV, sigma_barns}
-_DEFAULT_KISO = ("/Users/pford/Desktop/Kronos Fusion Energy/01 - RESEARCH & DATA/"
+_DEFAULT_KISO = ("/path/to/Kronos Fusion Energy/01 - RESEARCH & DATA/"
                  "01 - Research, Data & Codes/2026 Post Publication Research/AI_QUANTUM/"
                  "KRONOS_FAMILY_OF_CODES/_INCOMING_DATA/kiso")
 KISO_XS_DIR = Path(os.environ.get("KODEX_KISO_XS", _DEFAULT_KISO))
 
 
-_DEFAULT_KWARD = ("/Users/pford/Desktop/Kronos Fusion Energy/01 - RESEARCH & DATA/"
+_DEFAULT_KWARD = ("/path/to/Kronos Fusion Energy/01 - RESEARCH & DATA/"
                   "01 - Research, Data & Codes/2026 Post Publication Research/AI_QUANTUM/"
                   "KRONOS_FAMILY_OF_CODES/_INCOMING_DATA/kward")
 KWARD_DIR = Path(os.environ.get("KODEX_KWARD", _DEFAULT_KWARD))

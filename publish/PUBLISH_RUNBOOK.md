@@ -37,7 +37,7 @@ toolkit) as related-identifiers, honest card preserved. Per-code attach set: `<c
 ## Preflight (once)
 
 ```bash
-cd "/Users/pford/Desktop/Kronos Fusion Energy/04 - IT INFRASTRUCTURE/07 - IT Infrastructure & Code Repos/Code Repos (live)/kronos-ml"
+cd "/path/to/Kronos Fusion Energy/04 - IT INFRASTRUCTURE/07 - IT Infrastructure & Code Repos/Code Repos (live)/kronos-ml"
 PY=~/kronos-hpc-build/ml311_venv/bin/python
 $PY -m pytest tests/ -q                 # expect 9 passed
 $PY publish/_percode.py                  # (re)builds publish/records/<code>/ for all 26 (resume-safe)
